@@ -1,0 +1,6 @@
+@SuperMarketPOS.Api_HostAddress = http://localhost:5089
+
+GET {{SuperMarketPOS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

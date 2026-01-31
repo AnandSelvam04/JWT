@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SuperMarketPOS.Api/SuperMarketPOS.Api.csproj" />
+  <Project Path="SuperMarketPOS.Core/SuperMarketPOS.Core.csproj" />
+  <Project Path="SuperMarketPOS.Infrastructure/SuperMarketPOS.Infrastructure.csproj" />
+  <Project Path="SuperMarketPOS.Model/SuperMarketPOS.Model.csproj" />
+</Solution>
